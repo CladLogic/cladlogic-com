@@ -400,76 +400,76 @@ main{flex:1}
   .legal .content{font-size:1rem}
 }
 
-/* ---------- Cut page (C-101) feature showcase: every rule below is scoped to .page-cut ---------- */
-.page-cut .h2{font-weight:500}
-.page-cut .ben{font-family:var(--sans);font-size:1.25rem;line-height:1.5;color:var(--ink-2);margin:0;max-width:52rem}
-.page-cut .cx{display:block;width:100%;height:auto}
-.page-cut .cx .m{font-family:var(--mono);font-weight:500;letter-spacing:.06em}
-.page-cut .cx .s{font-family:var(--serif)}
-.page-cut .sw-dash{width:1.125rem;height:0;border-top:2px dashed var(--amber)}
-.page-cut .sw-line{width:1.125rem;height:.1875rem;background:var(--amber)}
-.page-cut .fx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3.5rem;align-items:start}
-.page-cut .fx.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.page-cut .fx.flip>.fx-art{order:-1}
-.page-cut .fx.two-up{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:3rem}
-.page-cut .bul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.page-cut .bul li{position:relative;padding:.75rem 0 .75rem 1.5rem;border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:1rem;line-height:1.55;color:var(--ink-2)}
-.page-cut .bul li::before{content:"";position:absolute;left:0;top:1.25rem;width:.5rem;height:.5rem;background:var(--amber)}
-.page-cut .bul b{color:var(--ink);font-weight:600}
-.page-cut .bul.c2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.5rem;margin-bottom:2.5rem}
-.page-cut .sub{font-family:var(--mono);font-size:.75rem;font-weight:500;line-height:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-ink);margin:0 0 1rem}
-.page-cut .fig-legend .sw{flex:none}
+/* ---------- Cut (C-101) and Released (R-101) feature showcase: every rule below is scoped to .page-cut or .page-released ---------- */
+.page-cut .h2,.page-released .h2{font-weight:500}
+.page-cut .ben,.page-released .ben{font-family:var(--sans);font-size:1.25rem;line-height:1.5;color:var(--ink-2);margin:0;max-width:52rem}
+.page-cut .cx,.page-released .cx{display:block;width:100%;height:auto}
+.page-cut .cx .m,.page-released .cx .m{font-family:var(--mono);font-weight:500;letter-spacing:.06em}
+.page-cut .cx .s,.page-released .cx .s{font-family:var(--serif)}
+.page-cut .sw-dash,.page-released .sw-dash{width:1.125rem;height:0;border-top:2px dashed var(--amber)}
+.page-cut .sw-line,.page-released .sw-line{width:1.125rem;height:.1875rem;background:var(--amber)}
+.page-cut .fx,.page-released .fx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3.5rem;align-items:start}
+.page-cut .fx.flip,.page-released .fx.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.page-cut .fx.flip>.fx-art,.page-released .fx.flip>.fx-art{order:-1}
+.page-cut .fx.two-up,.page-released .fx.two-up{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:3rem}
+.page-cut .bul,.page-released .bul{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.page-cut .bul li,.page-released .bul li{position:relative;padding:.75rem 0 .75rem 1.5rem;border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:1rem;line-height:1.55;color:var(--ink-2)}
+.page-cut .bul li::before,.page-released .bul li::before{content:"";position:absolute;left:0;top:1.25rem;width:.5rem;height:.5rem;background:var(--amber)}
+.page-cut .bul b,.page-released .bul b{color:var(--ink);font-weight:600}
+.page-cut .bul.c2,.page-released .bul.c2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.5rem;margin-bottom:2.5rem}
+.page-cut .sub,.page-released .sub{font-family:var(--mono);font-size:.75rem;font-weight:500;line-height:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-ink);margin:0 0 1rem}
+.page-cut .fig-legend .sw,.page-released .fig-legend .sw{flex:none}
 /* by the numbers */
-.page-cut .nums-sec{padding-top:3rem;padding-bottom:3rem}
-.page-cut .nums-sec>.label{margin-bottom:1.25rem}
-.page-cut .nums{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
-.page-cut .nums li{display:flex;flex-direction:column;gap:.625rem;padding:1.5rem 1.5rem 1.75rem;background:var(--paper)}
-.page-cut .n-big{font-family:var(--serif);font-size:3.5rem;line-height:1;letter-spacing:-.02em;color:var(--ink)}
-.page-cut .nums li:first-child .n-big,.page-cut .nums li:last-child .n-big{color:var(--amber-ink)}
-.page-cut .n-txt{font-family:var(--sans);font-size:1rem;font-weight:500;line-height:1.45;color:var(--ink-2);margin:0}
+.page-cut .nums-sec,.page-released .nums-sec{padding-top:3rem;padding-bottom:3rem}
+.page-cut .nums-sec>.label,.page-released .nums-sec>.label{margin-bottom:1.25rem}
+.page-cut .nums,.page-released .nums{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.page-cut .nums li,.page-released .nums li{display:flex;flex-direction:column;gap:.625rem;padding:1.5rem 1.5rem 1.75rem;background:var(--paper)}
+.page-cut .n-big,.page-released .n-big{font-family:var(--serif);font-size:3.5rem;line-height:1;letter-spacing:-.02em;color:var(--ink)}
+.page-cut .nums li:first-child .n-big,.page-cut .nums li:last-child .n-big,.page-released .nums li:first-child .n-big,.page-released .nums li:last-child .n-big{color:var(--amber-ink)}
+.page-cut .n-txt,.page-released .n-txt{font-family:var(--sans);font-size:1rem;font-weight:500;line-height:1.45;color:var(--ink-2);margin:0}
 /* pipeline strip */
-.page-cut .pipe{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
-.page-cut .pipe>li{display:flex;flex-direction:column;background:var(--paper)}
-.page-cut .p-art,.page-cut .o-art{background:var(--well);padding:.75rem 1rem;border-bottom:1px solid var(--ink)}
-.page-cut .p-body{display:flex;flex-direction:column;gap:.375rem;padding:1rem 1.125rem 1.25rem}
-.page-cut .p-body .s-bub{margin-bottom:.25rem}
+.page-cut .pipe,.page-released .pipe{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.page-cut .pipe>li,.page-released .pipe>li{display:flex;flex-direction:column;background:var(--paper)}
+.page-cut .p-art,.page-cut .o-art,.page-released .p-art,.page-released .o-art{background:var(--well);padding:.75rem 1rem;border-bottom:1px solid var(--ink)}
+.page-cut .p-body,.page-released .p-body{display:flex;flex-direction:column;gap:.375rem;padding:1rem 1.125rem 1.25rem}
+.page-cut .p-body .s-bub,.page-released .p-body .s-bub{margin-bottom:.25rem}
 /* toolpath library + fold checks */
-.page-cut .ops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
-.page-cut .ops>li{display:flex;flex-direction:column;background:var(--paper)}
-.page-cut .ops.ents{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:1.5rem}
-.page-cut .ops.chk3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.page-cut .o-cap{display:flex;gap:.5rem;margin:0;padding:.75rem .875rem .875rem;font-family:var(--sans);font-size:.9375rem;font-weight:600;line-height:1.35;color:var(--ink)}
-.page-cut .o-n{font-family:var(--mono);font-size:.75rem;font-weight:500;color:var(--amber-ink);padding-top:.125rem}
-.page-cut .k-body{display:flex;flex-direction:column;gap:.375rem;padding:1rem 1.25rem 1.25rem}
-.page-cut .h3c{font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.15;margin:0;color:var(--ink)}
+.page-cut .ops,.page-released .ops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.page-cut .ops>li,.page-released .ops>li{display:flex;flex-direction:column;background:var(--paper)}
+.page-cut .ops.ents,.page-released .ops.ents{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:1.5rem}
+.page-cut .ops.chk3,.page-released .ops.chk3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.page-cut .o-cap,.page-released .o-cap{display:flex;gap:.5rem;margin:0;padding:.75rem .875rem .875rem;font-family:var(--sans);font-size:.9375rem;font-weight:600;line-height:1.35;color:var(--ink)}
+.page-cut .o-n,.page-released .o-n{font-family:var(--mono);font-size:.75rem;font-weight:500;color:var(--amber-ink);padding-top:.125rem}
+.page-cut .k-body,.page-released .k-body{display:flex;flex-direction:column;gap:.375rem;padding:1rem 1.25rem 1.25rem}
+.page-cut .h3c,.page-released .h3c{font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.15;margin:0;color:var(--ink)}
 /* the lead feature: fold check */
-.page-cut .sec.lead{border-top:3px solid var(--amber)}
-.page-cut .fig-lead{margin-bottom:3rem}
-.page-cut .fold2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.75rem}
-.page-cut .fold2 .cx+.cx{border-left:1px solid var(--plate-rule)}
+.page-cut .sec.lead,.page-released .sec.lead{border-top:3px solid var(--amber)}
+.page-cut .fig-lead,.page-released .fig-lead{margin-bottom:3rem}
+.page-cut .fold2,.page-released .fold2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.75rem}
+.page-cut .fold2 .cx+.cx,.page-released .fold2 .cx+.cx{border-left:1px solid var(--plate-rule)}
 /* motion: each drawing's resting state is its end state; prefers-reduced-motion leaves it there */
 @media (prefers-reduced-motion:no-preference){
-  .page-cut .cx .draw{animation:cx-draw 7s ease-in-out infinite}
-  .page-cut .cx .pulse{animation:cx-pulse 2.4s ease-in-out infinite}
-  .page-cut .cx .hl{animation:cx-hl 12s linear infinite}
-  .page-cut .cx .hl2{animation-delay:3s}.page-cut .cx .hl3{animation-delay:6s}.page-cut .cx .hl4{animation-delay:9s}
-  .page-cut .cx .scan{animation:cx-scan 3.2s ease-in-out infinite}
-  .page-cut .cx .to-origin{animation:cx-origin 7s ease-in-out infinite}
-  .page-cut .cx .seek{animation:cx-seek 6s ease-in-out infinite}
-  .page-cut .cx .flow{animation:cx-flow 1.2s linear infinite}
-  .page-cut .cx .head{animation:cx-head 4s linear infinite}
-  .page-cut .cx .gantry{animation:cx-gantry 9s ease-in-out infinite}
-  .page-cut .cx .carriage{animation:cx-carriage 4.5s ease-in-out infinite}
-  .page-cut .cx .scrub{animation:cx-scrub 9s linear infinite}
-  .page-cut .cx .ok-a{animation:cx-oka 8s linear infinite}
-  .page-cut .cx .ok-b{animation:cx-okb 8s linear infinite}
-  .page-cut .cx .token{animation:cx-token 6s ease-in-out infinite}
-  .page-cut .pipe>li{animation:cx-stage 9s linear infinite}
-  .page-cut .pipe>li:nth-child(2){animation-delay:1.5s}.page-cut .pipe>li:nth-child(3){animation-delay:3s}
-  .page-cut .pipe>li:nth-child(4){animation-delay:4.5s}.page-cut .pipe>li:nth-child(5){animation-delay:6s}
-  .page-cut .pipe>li:nth-child(6){animation-delay:7.5s}
+  .page-cut .cx .draw,.page-released .cx .draw{animation:cx-draw 7s ease-in-out infinite}
+  .page-cut .cx .pulse,.page-released .cx .pulse{animation:cx-pulse 2.4s ease-in-out infinite}
+  .page-cut .cx .hl,.page-released .cx .hl{animation:cx-hl 12s linear infinite}
+  .page-cut .cx .hl2,.page-released .cx .hl2{animation-delay:3s}.page-cut .cx .hl3,.page-released .cx .hl3{animation-delay:6s}.page-cut .cx .hl4,.page-released .cx .hl4{animation-delay:9s}
+  .page-cut .cx .scan,.page-released .cx .scan{animation:cx-scan 3.2s ease-in-out infinite}
+  .page-cut .cx .to-origin,.page-released .cx .to-origin{animation:cx-origin 7s ease-in-out infinite}
+  .page-cut .cx .seek,.page-released .cx .seek{animation:cx-seek 6s ease-in-out infinite}
+  .page-cut .cx .flow,.page-released .cx .flow{animation:cx-flow 1.2s linear infinite}
+  .page-cut .cx .head,.page-released .cx .head{animation:cx-head 4s linear infinite}
+  .page-cut .cx .gantry,.page-released .cx .gantry{animation:cx-gantry 9s ease-in-out infinite}
+  .page-cut .cx .carriage,.page-released .cx .carriage{animation:cx-carriage 4.5s ease-in-out infinite}
+  .page-cut .cx .scrub,.page-released .cx .scrub{animation:cx-scrub 9s linear infinite}
+  .page-cut .cx .ok-a,.page-released .cx .ok-a{animation:cx-oka 8s linear infinite}
+  .page-cut .cx .ok-b,.page-released .cx .ok-b{animation:cx-okb 8s linear infinite}
+  .page-cut .cx .token,.page-released .cx .token{animation:cx-token 6s ease-in-out infinite}
+  .page-cut .pipe>li,.page-released .pipe>li{animation:cx-stage 9s linear infinite}
+  .page-cut .pipe>li:nth-child(2),.page-released .pipe>li:nth-child(2){animation-delay:1.5s}.page-cut .pipe>li:nth-child(3),.page-released .pipe>li:nth-child(3){animation-delay:3s}
+  .page-cut .pipe>li:nth-child(4),.page-released .pipe>li:nth-child(4){animation-delay:4.5s}.page-cut .pipe>li:nth-child(5),.page-released .pipe>li:nth-child(5){animation-delay:6s}
+  .page-cut .pipe>li:nth-child(6),.page-released .pipe>li:nth-child(6){animation-delay:7.5s}
 }
-.page-cut .cx .hl,.page-cut .cx .ok-b{opacity:0}
+.page-cut .cx .hl,.page-cut .cx .ok-b,.page-released .cx .hl,.page-released .cx .ok-b{opacity:0}
 @keyframes cx-draw{0%{stroke-dasharray:1 1;stroke-dashoffset:1}45%,100%{stroke-dasharray:1 1;stroke-dashoffset:0}}
 @keyframes cx-pulse{0%,100%{opacity:1}50%{opacity:.25}}
 @keyframes cx-hl{0%,24%{opacity:1}25%,100%{opacity:0}}
@@ -486,29 +486,46 @@ main{flex:1}
 @keyframes cx-token{0%,10%{transform:translateX(-420px)}35%{transform:translateX(-280px)}60%{transform:translateX(-140px)}85%,100%{transform:translateX(0)}}
 @keyframes cx-stage{0%,16%{box-shadow:inset 0 -4px 0 var(--amber)}17%,100%{box-shadow:none}}
 @media (min-width:1440px){
-  .page-cut .n-big{font-size:4rem}
+  .page-cut .n-big,.page-released .n-big{font-size:4rem}
 }
 @media (max-width:1279.98px){
-  .page-cut .pipe{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .page-cut .ops{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .page-cut .n-big{font-size:3rem}
+  .page-cut .pipe,.page-released .pipe{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .page-cut .ops,.page-released .ops{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .page-cut .n-big,.page-released .n-big{font-size:3rem}
 }
 @media (max-width:1023.98px){
-  .page-cut .fx,.page-cut .fx.flip,.page-cut .fx.two-up{grid-template-columns:minmax(0,1fr);gap:2rem}
-  .page-cut .fx>.fx-art{order:-1}
-  .page-cut .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .page-cut .nums li:last-child{grid-column:1/-1}
-  .page-cut .ops{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .page-cut .ben{font-size:1.125rem}
+  .page-cut .fx,.page-cut .fx.flip,.page-cut .fx.two-up,.page-released .fx,.page-released .fx.flip,.page-released .fx.two-up{grid-template-columns:minmax(0,1fr);gap:2rem}
+  .page-cut .fx>.fx-art,.page-released .fx>.fx-art{order:-1}
+  .page-cut .nums,.page-released .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .page-cut .nums li:last-child,.page-released .nums li:last-child{grid-column:1/-1}
+  .page-cut .ops,.page-released .ops{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .page-cut .ben,.page-released .ben{font-size:1.125rem}
 }
 @media (max-width:767.98px){
-  .page-cut .cx .lt{display:none}
-  .page-cut .bul.c2,.page-cut .fold2,.page-cut .ops.chk3{grid-template-columns:minmax(0,1fr)}
-  .page-cut .fold2 .cx+.cx{border-left:0;border-top:1px solid var(--plate-rule)}
-  .page-cut .pipe,.page-cut .ops,.page-cut .ops.ents{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .page-cut .nums{grid-template-columns:minmax(0,1fr)}
-  .page-cut .n-big{font-size:2.75rem}
-  .page-cut .ben{font-size:1.0625rem}
-  .page-cut .o-cap{font-size:.875rem;padding:.625rem .75rem .75rem}
-  .page-cut .p-body{padding:.75rem .875rem 1rem}
+  .page-cut .cx .lt,.page-released .cx .lt{display:none}
+  .page-cut .bul.c2,.page-cut .fold2,.page-cut .ops.chk3,.page-released .bul.c2,.page-released .fold2,.page-released .ops.chk3{grid-template-columns:minmax(0,1fr)}
+  .page-cut .fold2 .cx+.cx,.page-released .fold2 .cx+.cx{border-left:0;border-top:1px solid var(--plate-rule)}
+  .page-cut .pipe,.page-cut .ops,.page-cut .ops.ents,.page-released .pipe,.page-released .ops,.page-released .ops.ents{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .page-cut .nums,.page-released .nums{grid-template-columns:minmax(0,1fr)}
+  .page-cut .n-big,.page-released .n-big{font-size:2.75rem}
+  .page-cut .ben,.page-released .ben{font-size:1.0625rem}
+  .page-cut .o-cap,.page-released .o-cap{font-size:.875rem;padding:.625rem .75rem .75rem}
+  .page-cut .p-body,.page-released .p-body{padding:.75rem .875rem 1rem}
+}
+/* ---------- Released page (R-101) only ---------- */
+.page-released .app-cta{margin-top:2.5rem}
+.page-released .roles{margin-bottom:3rem}
+.page-released .ops.chk3{margin-top:2.5rem}
+@media (prefers-reduced-motion:no-preference){
+  .page-released .cx .drive{animation:rl-drive 7s ease-in-out infinite}
+  .page-released .cx .slide{animation:rl-slide 6s ease-in-out infinite}
+  .page-released .cx .scany{animation:rl-scany 3.2s ease-in-out infinite}
+}
+@keyframes rl-drive{0%,12%{transform:translateX(-24px)}55%,100%{transform:translateX(0)}}
+@keyframes rl-slide{0%,15%{transform:translate(-142px,0)}55%,100%{transform:translate(0,0)}}
+@keyframes rl-scany{0%,100%{transform:translateY(0)}50%{transform:translateY(80px)}}
+@media (min-width:1280px){
+  .page-released .roles{grid-template-columns:repeat(5,1fr)}
+  .page-released .roles li:nth-child(4n+1){border-left:1px solid var(--rule)}
+  .page-released .roles li:nth-child(5n+1){border-left:0}
 }
