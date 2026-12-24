@@ -27,7 +27,7 @@
 <div class="hdr-act"><a class="lk-mono" href="mailto:support@cladlogic.com">support@cladlogic.com</a><a class="btn-line" href="https://released.cladlogic.com">Sign in<svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/></svg></a></div>
 </header>
 <main id="main" tabindex="-1">
-<section class="page-head"><div class="wrap"><h1>Privacy Policy</h1><p>Last updated: April 14, 2026</p></div></section>
+<section class="page-head"><div class="wrap"><h1>Privacy Policy</h1><p>Last updated: December 24, 2026</p></div></section>
 <section class="legal"><div class="wrap"><div class="content">
     <h2>1. Who We Are</h2>
     <p>CladLogic ("we," "us," or "our") operates the CladLogic Released application, a release-tracking platform for facade fabrication teams. Our contact address is <a href="mailto:support@cladlogic.com">support@cladlogic.com</a>.</p>
@@ -37,7 +37,8 @@
     <ul>
       <li><strong>Account information:</strong> Name, email address, role, and employer (tenant) provided at registration.</li>
       <li><strong>Usage data:</strong> Actions taken within the app (release updates, document uploads, status changes) tied to your user account.</li>
-      <li><strong>Uploaded files:</strong> Documents uploaded by your organization are stored in Microsoft Azure Blob Storage.</li>
+      <li><strong>Uploaded files:</strong> Documents and photos uploaded by your organization are stored in Microsoft Azure Blob Storage.</li>
+      <li><strong>What you write:</strong> Notes, install reports, release chat messages and problem reports, tied to your user account.</li>
       <li><strong>Device tokens:</strong> If you use the iOS app, your device push token is stored to deliver notifications.</li>
       <li><strong>Log data:</strong> Server logs including IP address, timestamp, and request path for security and debugging purposes.</li>
     </ul>
@@ -50,18 +51,21 @@
       <li>Send push notifications relevant to your role (if enabled).</li>
       <li>Maintain system security, diagnose errors, and improve reliability.</li>
       <li>Create nightly encrypted backups of your organization's data.</li>
+      <li>Estimate drafting time from shop drawings, translate notes and messages, and summarize install reports, using the AI provider named in Section 5.</li>
     </ul>
     <p>We do not use your data for advertising. We do not sell your data. We do not share your data with third parties except as described in Section 5.</p>
 
     <h2>4. Data Storage and Security</h2>
-    <p>All data is stored on infrastructure hosted in Microsoft Azure (United States). Databases are encrypted at rest. File storage uses Azure Blob Storage with access controlled via time-limited signed URLs. Backups are encrypted and retained for 30 days.</p>
+    <p>Your organization's records and files are stored on infrastructure hosted in Microsoft Azure (United States). Databases are encrypted at rest. File storage uses Azure Blob Storage with access controlled via time-limited signed URLs. Backups are encrypted. Nightly backups are retained for 30 days, and database recovery copies for up to 35 days.</p>
     <p>Access to your organization's data is strictly scoped to users within your tenant. No other tenant can access your data.</p>
 
     <h2>5. Third-Party Services</h2>
-    <p>We use the following third-party infrastructure providers:</p>
+    <p>We use the following third-party providers:</p>
     <ul>
       <li><strong>Microsoft Azure</strong> — application hosting, database, and file storage.</li>
       <li><strong>Apple Push Notification Service (APNs)</strong> — delivery of iOS push notifications.</li>
+      <li><strong>Anthropic</strong> — AI processing for three features. Shop drawings uploaded to a project are sent automatically to estimate drafting time. A note or chat message is sent when someone asks to translate it. Install report counts and notes are sent when someone asks for a summary.</li>
+      <li><strong>Sentry</strong> — error and crash reports from the web app, the iOS app and our servers, with technical details such as the device, the app version and where the error happened.</li>
     </ul>
     <p>These providers act as data processors under our direction and are bound by their own privacy and security commitments.</p>
 
